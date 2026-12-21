@@ -1,10 +1,10 @@
 [
   {
-    "id": "49824cfa-2d3a-4807-a7e0-e32d9a8d56ae",
-    "title": "Coffee",
-    "amount": 4.5,
+    "id": "f2762286-2a00-4ac5-bc14-bb306f698fff",
+    "title": "Twat",
+    "amount": 20,
     "category": "Food",
-    "date": "2026-12-18"
+    "date": "2026-12-19"
   },
   {
     "id": "1",
@@ -14,13 +14,6 @@
     "date": "2026-10-02"
   },
   {
-    "id": "2",
-    "title": "Bus pass",
-    "amount": 45,
-    "category": "Transport",
-    "date": "2026-10-01"
-  },
-  {
     "id": "3",
     "title": "Rent",
     "amount": 850,
@@ -28,10 +21,10 @@
     "date": "2026-10-01"
   },
   {
-    "id": "f2762286-2a00-4ac5-bc14-bb306f698fff",
-    "title": "Twat",
-    "amount": 20,
-    "category": "Food",
-    "date": "2026-12-19"
+    "id": "d08b9659-a4d0-481c-be34-4b0320963f31",
+    "title": "Bus fair",
+    "amount": 25,
+    "category": "Transport",
+    "date": "2026-12-21"
   }
 ]

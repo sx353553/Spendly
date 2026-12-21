@@ -1,6 +1,7 @@
 import { getExpenses } from "@/lib/expenses";
 import { formatMoney, sum } from "@/lib/helpers";
 import Link from "next/link";
+import DeleteButton from "@/components/DeleteButton";
 
 export default async function HomePage() {
   const expenses = await getExpenses();
@@ -29,6 +30,10 @@ export default async function HomePage() {
                 </p>
               </div>
               <p className="expense-amount">{formatMoney(expense.amount)}</p>
+              <div className="expense-actions">
+                <Link  href={`/expenses/${expense.id}/edit`}>Edit</Link>
+              <DeleteButton id={expense.id} />
+              </div>
             </li>
           ))}
         </ul>
