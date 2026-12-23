@@ -1,10 +1,14 @@
 import { getExpenses } from "@/lib/expenses";
-import { formatMoney, sum } from "@/lib/helpers";
+import { formatMoney, sum, getMonths } from "@/lib/helpers";
+import Filters from "@/components/filters";
 import Link from "next/link";
 import DeleteButton from "@/components/DeleteButton";
 
-export default async function HomePage() {
+export default async function HomePage({ searchParams }) {
+  const filters = await searchParams;
   const expenses = await getExpenses();
+
+  
 
   return (
     <main>
