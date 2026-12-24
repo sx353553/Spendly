@@ -8,7 +8,22 @@ export default async function HomePage({ searchParams }) {
   const filters = await searchParams;
   const expenses = await getExpenses();
 
-  
+  if(expenses.length === 0) {
+    return (
+      <main>
+        <h1>Expenses</h1>
+        <p className="muted">No expenses yet</p>
+        <Link href="/expenses/new" ClassName="+ Add expenses"></Link>
+      </main>
+    )
+  }
+
+  const months = getMonths(expenses);
+  const month = filters.month ?? months[0];
+  const category = filters.category ?? "all";
+
+  const monthExpenses = expenses.filter((expense) => expense.date.startsWith(month));
+  const showExpenses = category === "all" ? monthExpenses : monthExpenses.filter((expense) => expense.category === category)
 
   return (
     <main>
