@@ -17,7 +17,7 @@ export default function Filters({ months, month, category }) {
 
   return (
     <div className="filters">
-      <select value={month} onchange={handleMonthChanges}>
+      <select value={month} onChange={handleMonthChanges}>
         {months.map((m) => (
           <option key={m} value={m}>
             {formatMonth(m)}
