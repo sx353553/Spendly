@@ -58,7 +58,7 @@ export default function ExpenseForm({ expense }) {
       </label>
 
       <label>
-        category
+        Category
         <select value={category} onChange={(e) => setCategory(e.target.value)}>
           {CATEGORIES.map((name) => (
             <option key={name}>{name}</option>

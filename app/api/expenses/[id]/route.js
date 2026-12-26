@@ -7,7 +7,7 @@ export async function PATCH(request, { params}) {
   
   const error = validateExpense(data);
   if(error) {
-    return Response.json({ error }, { status: 404})
+    return Response.json({ error }, { status: 400})
   }
 
   const expense = await updateExpense(id, data);
